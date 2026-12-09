@@ -1,0 +1,4 @@
+node_modules/
+data/admin.sqlite
+data/admin.sqlite-shm
+data/admin.sqlite-wal

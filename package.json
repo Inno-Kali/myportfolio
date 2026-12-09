@@ -1,0 +1,12 @@
+{
+  "name": "rezume-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio site with a local SQLite-backed admin login",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

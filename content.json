@@ -1,0 +1,663 @@
+{
+    "portfolio":  [
+                      {
+                          "title":  "Brand Identity 1",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-1.jpg",
+                          "alt":  "Brand Identity 1"
+                      },
+                      {
+                          "title":  "Brand Identity 2",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-2.jpg",
+                          "alt":  "Brand Identity 2"
+                      },
+                      {
+                          "title":  "Brand Identity 3",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-3.jpg",
+                          "alt":  "Brand Identity 3"
+                      },
+                      {
+                          "title":  "Brand Identity 4",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-4.jpg",
+                          "alt":  "Brand Identity 4"
+                      },
+                      {
+                          "title":  "Brand Identity 5",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-5.jpg",
+                          "alt":  "Brand Identity 5"
+                      },
+                      {
+                          "title":  "Brand Identity 6",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-6.jpg",
+                          "alt":  "Brand Identity 6"
+                      },
+                      {
+                          "title":  "Brand Identity 7",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/branding-7.jpg",
+                          "alt":  "Brand Identity 7"
+                      },
+                      {
+                          "title":  "Logo Design 1",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-1.jpg",
+                          "alt":  "Logo Design 1"
+                      },
+                      {
+                          "title":  "Logo Design 2",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-2.jpg",
+                          "alt":  "Logo Design 2"
+                      },
+                      {
+                          "title":  "Logo Design 3",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-3.jpg",
+                          "alt":  "Logo Design 3"
+                      },
+                      {
+                          "title":  "Logo Design 4",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-4.jpg",
+                          "alt":  "Logo Design 4"
+                      },
+                      {
+                          "title":  "Logo Design 5",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-5.jpg",
+                          "alt":  "Logo Design 5"
+                      },
+                      {
+                          "title":  "Logo Design 6",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-6.jpg",
+                          "alt":  "Logo Design 6"
+                      },
+                      {
+                          "title":  "Logo Design 7",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-7.jpg",
+                          "alt":  "Logo Design 7"
+                      },
+                      {
+                          "title":  "Logo Design 8",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-8.jpg",
+                          "alt":  "Logo Design 8"
+                      },
+                      {
+                          "title":  "Logo Design 9",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-9.jpg",
+                          "alt":  "Logo Design 9"
+                      },
+                      {
+                          "title":  "Logo Design 10",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-10.jpg",
+                          "alt":  "Logo Design 10"
+                      },
+                      {
+                          "title":  "Logo Design 11",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-11.jpg",
+                          "alt":  "Logo Design 11"
+                      },
+                      {
+                          "title":  "Logo Design 12",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-12.jpg",
+                          "alt":  "Logo Design 12"
+                      },
+                      {
+                          "title":  "Logo Design 13",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-13.jpg",
+                          "alt":  "Logo Design 13"
+                      },
+                      {
+                          "title":  "Logo Design 14",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-14.jpg",
+                          "alt":  "Logo Design 14"
+                      },
+                      {
+                          "title":  "Logo Design 15",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-15.jpg",
+                          "alt":  "Logo Design 15"
+                      },
+                      {
+                          "title":  "Logo Design 16",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-16.jpg",
+                          "alt":  "Logo Design 16"
+                      },
+                      {
+                          "title":  "Logo Design 17",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-17.jpg",
+                          "alt":  "Logo Design 17"
+                      },
+                      {
+                          "title":  "Logo Design 18",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-18.jpg",
+                          "alt":  "Logo Design 18"
+                      },
+                      {
+                          "title":  "Logo Design 19",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-19.jpg",
+                          "alt":  "Logo Design 19"
+                      },
+                      {
+                          "title":  "Logo Design 20",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-20.jpg",
+                          "alt":  "Logo Design 20"
+                      },
+                      {
+                          "title":  "Logo Design 21",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-21.jpg",
+                          "alt":  "Logo Design 21"
+                      },
+                      {
+                          "title":  "Logo Design 22",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-22.jpg",
+                          "alt":  "Logo Design 22"
+                      },
+                      {
+                          "title":  "Logo Design 23",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-23.jpg",
+                          "alt":  "Logo Design 23"
+                      },
+                      {
+                          "title":  "Logo Design 24",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-24.jpg",
+                          "alt":  "Logo Design 24"
+                      },
+                      {
+                          "title":  "Logo Design 25",
+                          "category":  "Logo \u0026 Brands",
+                          "image":  "images/logo\u0026brands/logo-25.jpg",
+                          "alt":  "Logo Design 25"
+                      },
+                      {
+                          "title":  "Flyer 1",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-1.jpg",
+                          "alt":  "Flyer 1"
+                      },
+                      {
+                          "title":  "Flyer 2",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-2.jpg",
+                          "alt":  "Flyer 2"
+                      },
+                      {
+                          "title":  "Flyer 3",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-3.jpg",
+                          "alt":  "Flyer 3"
+                      },
+                      {
+                          "title":  "Flyer 4",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-4.jpg",
+                          "alt":  "Flyer 4"
+                      },
+                      {
+                          "title":  "Flyer 5",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-5.jpg",
+                          "alt":  "Flyer 5"
+                      },
+                      {
+                          "title":  "Flyer 6",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-6.jpg",
+                          "alt":  "Flyer 6"
+                      },
+                      {
+                          "title":  "Flyer 7",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-7.jpg",
+                          "alt":  "Flyer 7"
+                      },
+                      {
+                          "title":  "Flyer 8",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-8.jpg",
+                          "alt":  "Flyer 8"
+                      },
+                      {
+                          "title":  "Flyer 9",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-9.jpg",
+                          "alt":  "Flyer 9"
+                      },
+                      {
+                          "title":  "Flyer 10",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-10.jpg",
+                          "alt":  "Flyer 10"
+                      },
+                      {
+                          "title":  "Flyer 11",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-11.jpg",
+                          "alt":  "Flyer 11"
+                      },
+                      {
+                          "title":  "Flyer 12",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-12.jpg",
+                          "alt":  "Flyer 12"
+                      },
+                      {
+                          "title":  "Flyer 13",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-13.jpg",
+                          "alt":  "Flyer 13"
+                      },
+                      {
+                          "title":  "Flyer 14",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-14.jpg",
+                          "alt":  "Flyer 14"
+                      },
+                      {
+                          "title":  "Flyer 15",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-15.jpg",
+                          "alt":  "Flyer 15"
+                      },
+                      {
+                          "title":  "Flyer 16",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-16.jpg",
+                          "alt":  "Flyer 16"
+                      },
+                      {
+                          "title":  "Flyer 17",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-17.jpg",
+                          "alt":  "Flyer 17"
+                      },
+                      {
+                          "title":  "Flyer 18",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-18.jpg",
+                          "alt":  "Flyer 18"
+                      },
+                      {
+                          "title":  "Flyer 19",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-19.jpg",
+                          "alt":  "Flyer 19"
+                      },
+                      {
+                          "title":  "Flyer 20",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-20.jpg",
+                          "alt":  "Flyer 20"
+                      },
+                      {
+                          "title":  "Flyer 21",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-21.jpg",
+                          "alt":  "Flyer 21"
+                      },
+                      {
+                          "title":  "Flyer 22",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-22.jpg",
+                          "alt":  "Flyer 22"
+                      },
+                      {
+                          "title":  "Flyer 23",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-23.jpg",
+                          "alt":  "Flyer 23"
+                      },
+                      {
+                          "title":  "Flyer 24",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-24.jpg",
+                          "alt":  "Flyer 24"
+                      },
+                      {
+                          "title":  "Flyer 25",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-25.jpg",
+                          "alt":  "Flyer 25"
+                      },
+                      {
+                          "title":  "Flyer 26",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-26.jpg",
+                          "alt":  "Flyer 26"
+                      },
+                      {
+                          "title":  "Flyer 27",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-27.jpg",
+                          "alt":  "Flyer 27"
+                      },
+                      {
+                          "title":  "Flyer 28",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-28.jpg",
+                          "alt":  "Flyer 28"
+                      },
+                      {
+                          "title":  "Flyer 29",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-29.jpg",
+                          "alt":  "Flyer 29"
+                      },
+                      {
+                          "title":  "Flyer 30",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-30.jpg",
+                          "alt":  "Flyer 30"
+                      },
+                      {
+                          "title":  "Flyer 31",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-31.jpg",
+                          "alt":  "Flyer 31"
+                      },
+                      {
+                          "title":  "Flyer 32",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-32.jpg",
+                          "alt":  "Flyer 32"
+                      },
+                      {
+                          "title":  "Flyer 33",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-33.jpg",
+                          "alt":  "Flyer 33"
+                      },
+                      {
+                          "title":  "Flyer 34",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-34.jpg",
+                          "alt":  "Flyer 34"
+                      },
+                      {
+                          "title":  "Flyer 35",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-35.jpg",
+                          "alt":  "Flyer 35"
+                      },
+                      {
+                          "title":  "Flyer 36",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-36.jpg",
+                          "alt":  "Flyer 36"
+                      },
+                      {
+                          "title":  "Flyer 37",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-37.jpg",
+                          "alt":  "Flyer 37"
+                      },
+                      {
+                          "title":  "Flyer 38",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-38.jpg",
+                          "alt":  "Flyer 38"
+                      },
+                      {
+                          "title":  "Flyer 39",
+                          "category":  "Flyers",
+                          "image":  "images/flyers/flyer-39.jpg",
+                          "alt":  "Flyer 39"
+                      },
+                      {
+                          "title":  "Typography 1",
+                          "category":  "Typography",
+                          "image":  "images/typography/typo-1.png",
+                          "alt":  "Typography 1"
+                      },
+                      {
+                          "title":  "Typography 2",
+                          "category":  "Typography",
+                          "image":  "images/typography/typo-2.png",
+                          "alt":  "Typography 2"
+                      },
+                      {
+                          "title":  "Typography 3",
+                          "category":  "Typography",
+                          "image":  "images/typography/typo-3.jpg",
+                          "alt":  "Typography 3"
+                      },
+                      {
+                          "title":  "Typography 4",
+                          "category":  "Typography",
+                          "image":  "images/typography/typo-4.jpg",
+                          "alt":  "Typography 4"
+                      },
+                      {
+                          "title":  "Packaging 1",
+                          "category":  "Packaging",
+                          "image":  "images/packaging/packaging-1.jpg",
+                          "alt":  "Packaging 1"
+                      },
+                      {
+                          "title":  "Packaging 2",
+                          "category":  "Packaging",
+                          "image":  "images/packaging/packaging-2.jpg",
+                          "alt":  "Packaging 2"
+                      },
+                      {
+                          "title":  "Packaging 3",
+                          "category":  "Packaging",
+                          "image":  "images/packaging/packaging-3.jpg",
+                          "alt":  "Packaging 3"
+                      },
+                      {
+                          "title":  "Packaging 4",
+                          "category":  "Packaging",
+                          "image":  "images/packaging/packaging-4.jpg",
+                          "alt":  "Packaging 4"
+                      },
+                      {
+                          "title":  "Packaging 5",
+                          "category":  "Packaging",
+                          "image":  "images/packaging/packaging-5.jpg",
+                          "alt":  "Packaging 5"
+                      },
+                      {
+                          "title":  "Mockup 1",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-1.jpg",
+                          "alt":  "Mockup 1"
+                      },
+                      {
+                          "title":  "Mockup 2",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-2.jpg",
+                          "alt":  "Mockup 2"
+                      },
+                      {
+                          "title":  "Mockup 3",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-3.jpg",
+                          "alt":  "Mockup 3"
+                      },
+                      {
+                          "title":  "Mockup 4",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-4.jpg",
+                          "alt":  "Mockup 4"
+                      },
+                      {
+                          "title":  "Mockup 5",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-5.jpg",
+                          "alt":  "Mockup 5"
+                      },
+                      {
+                          "title":  "Mockup 6",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-6.jpg",
+                          "alt":  "Mockup 6"
+                      },
+                      {
+                          "title":  "Mockup 7",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-7.jpg",
+                          "alt":  "Mockup 7"
+                      },
+                      {
+                          "title":  "Mockup 8",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-8.jpg",
+                          "alt":  "Mockup 8"
+                      },
+                      {
+                          "title":  "Mockup 9",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-9.jpg",
+                          "alt":  "Mockup 9"
+                      },
+                      {
+                          "title":  "Mockup 10",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-10.jpg",
+                          "alt":  "Mockup 10"
+                      },
+                      {
+                          "title":  "Mockup 11",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-11.jpg",
+                          "alt":  "Mockup 11"
+                      },
+                      {
+                          "title":  "Mockup 12",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-12.jpg",
+                          "alt":  "Mockup 12"
+                      },
+                      {
+                          "title":  "Mockup 13",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-13.jpg",
+                          "alt":  "Mockup 13"
+                      },
+                      {
+                          "title":  "Mockup 14",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-14.jpg",
+                          "alt":  "Mockup 14"
+                      },
+                      {
+                          "title":  "Mockup 15",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-15.jpg",
+                          "alt":  "Mockup 15"
+                      },
+                      {
+                          "title":  "Mockup 16",
+                          "category":  "Mockups",
+                          "image":  "images/mockups/mockup-16.jpg",
+                          "alt":  "Mockup 16"
+                      },
+                      {
+                          "title":  "Web Design 1",
+                          "category":  "Web Design",
+                          "image":  "images/web-design/web-1.jpg",
+                          "alt":  "Web Design 1"
+                      },
+                      {
+                          "title":  "Web Design 2",
+                          "category":  "Web Design",
+                          "image":  "images/web-design/web-2.jpg",
+                          "alt":  "Web Design 2"
+                      },
+                      {
+                          "title":  "Web Design 3",
+                          "category":  "Web Design",
+                          "image":  "images/web-design/web-3.jpg",
+                          "alt":  "Web Design 3"
+                      },
+                      {
+                          "title":  "Web Design 4",
+                          "category":  "Web Design",
+                          "image":  "images/web-design/web-4.jpg",
+                          "alt":  "Web Design 4"
+                      },
+                      {
+                          "title":  "Web Design 5",
+                          "category":  "Web Design",
+                          "image":  "images/web-design/web-5.jpg",
+                          "alt":  "Web Design 5"
+                      },
+                      {
+                          "title":  "Mobile App 1",
+                          "category":  "Mobile App Design",
+                          "image":  "images/mobile-app/mobile-app-1.jpg",
+                          "alt":  "Mobile App 1"
+                      },
+                      {
+                          "title":  "Mobile App 2",
+                          "category":  "Mobile App Design",
+                          "image":  "images/mobile-app/mobile-app-2.jpg",
+                          "alt":  "Mobile App 2"
+                      },
+                      {
+                          "title":  "Mobile App 3",
+                          "category":  "Mobile App Design",
+                          "image":  "images/mobile-app/mobile-app-3.jpg",
+                          "alt":  "Mobile App 3"
+                      },
+                      {
+                          "title":  "Mobile App 4",
+                          "category":  "Mobile App Design",
+                          "image":  "images/mobile-app/mobile-app-4.jpg",
+                          "alt":  "Mobile App 4"
+                      }
+                  ],
+    "testimonials":  [
+
+                     ],
+    "blog":  [
+                 {
+                     "url":  "",
+                     "comments":  "5 Comments",
+                     "date":  "Aug 7, 2018",
+                     "image":  "images/post_1.jpg",
+                     "title":  "Creative Product Designer From Facebook",
+                     "excerpt":  "Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic."
+                 },
+                 {
+                     "url":  "",
+                     "comments":  "5 Comments",
+                     "date":  "Aug 7, 2018",
+                     "image":  "images/post_2.jpg",
+                     "title":  "Creative Product Designer From Facebook",
+                     "excerpt":  "Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic."
+                 },
+                 {
+                     "url":  "",
+                     "comments":  "5 Comments",
+                     "date":  "Aug 7, 2018",
+                     "image":  "images/post_3.jpg",
+                     "title":  "Creative Product Designer From Facebook",
+                     "excerpt":  "Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic."
+                 }
+             ]
+}
