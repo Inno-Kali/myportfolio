@@ -338,8 +338,11 @@ const { DatabaseSync } = require('node:sqlite');
 
 const root = __dirname;
 const databasePath = path.resolve(process.env.ADMIN_DB_PATH || path.join(root, 'data', 'admin.sqlite'));
-const host = process.env.HOST || '127.0.0.1';
+const host = process.env.HOST || '0.0.0.0';
 const port = Number(process.env.PORT || 4173);
+if (!Number.isInteger(port) || port < 1 || port > 65535) {
+	throw new Error('PORT must be an integer between 1 and 65535.');
+}
 const sessionDurationMs = 8 * 60 * 60 * 1000;
 const sessionCookie = 'rezume_admin_session';
 const loginWindowMs = 15 * 60 * 1000;
@@ -455,7 +458,7 @@ function currentSession(request, response) {
 }
 
 function setSessionCookie(request, response, token) {
-	const secure = request.socket.encrypted ? '; Secure' : '';
+	const secure = request.socket.encrypted || process.env.NODE_ENV === 'production' ? '; Secure' : '';
 	response.setHeader(
 		'Set-Cookie',
 		`${sessionCookie}=${token}; Path=/; HttpOnly; SameSite=Strict; Max-Age=${sessionDurationMs / 1000}${secure}`
@@ -621,6 +624,10 @@ async function handleApi(request, response, pathname) {
 const server = http.createServer(async (request, response) => {
 	try {
 		const url = new URL(request.url, `http://${request.headers.host || '127.0.0.1'}`);
+		if (url.pathname === '/healthz' && request.method === 'GET') {
+			sendJson(response, 200, { status: 'ok' });
+			return;
+		}
 		if (url.pathname.startsWith('/api/')) {
 			await handleApi(request, response, url.pathname);
 			return;
