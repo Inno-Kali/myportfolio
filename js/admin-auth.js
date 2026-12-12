@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 (function () {
 	'use strict';
 
@@ -142,7 +142,7 @@
 			showMessage('Cannot connect to the local authentication server. Start it with "node server.js". ' + error.message, 'error');
 		});
 }());
-=======
+
 (function () {
 	'use strict';
 
@@ -286,4 +286,4 @@
 			showMessage('Cannot connect to the local authentication server. Start it with "node server.js". ' + error.message, 'error');
 		});
 }());
->>>>>>> 92e6a38 (Updated commit)
+

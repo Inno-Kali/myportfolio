@@ -293,28 +293,68 @@
 
 
 	var portfolioMasonry = function() {
- $('.filters ul li').click(function(){
-        $('.filters ul li').removeClass('active');
-        $(this).addClass('active');
-        
-        var data = $(this).attr('data-filter');
-        $grid.isotope({
-          filter: data
-        })
-      });
+		var gridElement = document.querySelector('#section-portfolio .grid');
+		if (!gridElement) return;
 
+		var $grid = $(gridElement);
+		var $viewMore = $('#portfolio-view-more');
+		var activeFilter = '*';
+		var visibleCount = 10;
 
-      if(document.getElementById("section-portfolio")){
-            var $grid = $(".grid").isotope({
-              itemSelector: ".all",
-              percentPosition: true,
-              masonry: {
-                columnWidth: ".all"
-              }
-            })
-      };
+		var updateFilter = function() {
+			var items = Array.prototype.slice.call(gridElement.children);
+			var matchingItems = items.filter(function(item) {
+				return activeFilter === '*' || $(item).is(activeFilter);
+			});
 
+			$grid.isotope({
+				filter: function() {
+					var index = matchingItems.indexOf(this);
+					return index !== -1 && index < visibleCount;
+				}
+			});
+			$viewMore.prop('hidden', matchingItems.length <= visibleCount);
+		};
 
+		$grid.isotope({
+			itemSelector: '.all',
+			percentPosition: true,
+			masonry: {
+				columnWidth: '.all'
+			}
+		});
+		updateFilter();
+
+		$('.filters ul li').on('click', function() {
+			$('.filters ul li').removeClass('active');
+			$(this).addClass('active');
+			activeFilter = $(this).attr('data-filter');
+			visibleCount = 10;
+			updateFilter();
+		});
+
+		$viewMore.on('click', function(event) {
+			event.preventDefault();
+			visibleCount += 10;
+			updateFilter();
+		});
+
+		new MutationObserver(function() {
+			$grid.isotope('reloadItems');
+			updateFilter();
+		}).observe(gridElement, { childList: true });
+	};
+
+	var scrollToTop = function() {
+		var $button = $('.scroll-to-top');
+
+		$(window).on('scroll', function() {
+			$button.prop('hidden', $(window).scrollTop() <= 300);
+		});
+
+		$button.on('click', function() {
+			$('html, body').animate({ scrollTop: 0 }, 500);
+		});
 	};
 
 
@@ -327,6 +367,7 @@
 		clickMenu();
 		smoothScroll();
 		portfolioMasonry();
+		scrollToTop();
 	});
 
 	

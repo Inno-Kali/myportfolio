@@ -1031,3 +1031,38 @@ h5,
   border-radius: 50%;
   object-fit: cover;
 }
+
+.scroll-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.scroll-to-top[hidden] {
+  display: none !important;
+}
+
+.scroll-to-top svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.service-deliverables-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 30px;
+  border-radius: 6px;
+}
+
+.service-deliverables-list {
+  text-align: center;
+}
